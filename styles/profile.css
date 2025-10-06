@@ -1,0 +1,117 @@
+body{
+    background-color:#c9d6ff;
+    background:linear-gradient(to right,#e2e2e2,#c9d6ff);
+    margin: 0;
+    padding: 0;
+    font-family: 'Arial', sans-serif;
+}
+.page {
+    width: 60%;
+    margin: 20px auto;
+    padding: 10px;
+    background-color: white;
+    border-radius: 10px;
+}
+h3{
+    color: #04069e;
+}
+.profile-info {
+    text-align: center;
+}
+.profile-info h2 {
+    margin-top: 10px;
+    font-size: 26px;
+    color: #0d3934;
+   
+}
+.profile-info p {
+    margin: 5px 0;
+    font-size: 16px;
+    color: #34495e;
+    text-align:justify;
+    padding: 2px;
+}
+.profile-info b {
+    color: #03796b;
+}
+.profile-info u {
+    color: #2804f2;
+}
+.reset h3 {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+#resetForm input{
+    width: 50%;
+    padding: 10px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-size: 16px;;
+    background-color:ghostwhite;
+}
+#saveBtn {
+    width: 50%;
+    padding: 5px;
+    background-color: #6bfe55;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+#saveBtn:hover {
+    background-color: #00796b;
+}
+.reservation-requests {
+    margin-top: 30px;
+    padding: 20px;
+    background-color: #fafafa;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+
+}
+.reservation-requests h3 {
+    font-size: 22px;
+    color: #04069e;
+    margin-bottom: 20px;
+}
+.order {
+    margin-bottom: 20px;
+    padding: 15px;
+    background-color: #e0f7fa;
+    border-radius: 10px;
+    box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+}
+.order h4 {
+    color: #5c0883;
+}
+.order h5 {
+    margin-top: 5px;
+    margin-bottom: 15px;
+    color: #2c3e50;
+}
+.order input[type="text"] {
+    width: 100%;
+    padding: 8px;
+    margin-top: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 14px;
+    box-sizing: border-box;
+}
+.order button {
+    width: 100%;
+    padding: 10px;
+    background-color: #26a69a;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    font-size: 16px;
+    
+}
+.order button:hover {
+    background-color: #00796b;
+}

@@ -1,0 +1,88 @@
+/* General Styles */
+body {
+    background-size: cover; 
+    background-position: center;
+    background-attachment: fixed;
+    font-family: Arial, sans-serif;
+    background-color:#c9d6ff;
+    background:linear-gradient(to right,#e2e2e2,#c9d6ff);
+    margin: 0;
+    padding: 20px;
+    color: #0c0c0c;
+    
+}
+
+h2 {
+    font-size: 24px;
+    color: #4A4A4A;
+    margin-bottom: 10px;
+}
+
+/* Styling the Section */
+.terms-section{
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    max-width: 800px;
+    margin: 50px auto;
+    padding: 30px;
+}
+
+p {
+    line-height: 2;
+    font-size: 16px;
+    color: #555;
+    margin-bottom: 20px;
+}
+
+/* Agreement checkbox and label */
+.agreement {
+    margin-top: 20px;
+    font-size: 16px;
+}
+
+.agreement input[type="checkbox"] {
+    margin-right: 10px;
+    cursor: pointer;
+}
+
+.agreement label {
+    color: #4A4A4A;
+    cursor: pointer;
+}
+
+/* Button Styles */
+.action-buttons {
+    display: flex;
+    justify-content: flex-end;
+    margin-top: 20px;
+}
+
+button {
+    padding: 10px 20px;
+    font-size: 16px;
+    border-radius: 5px;
+    border: none;
+    cursor: pointer;
+    margin-left: 10px;
+}
+
+.accept-btn {
+    background-color: #4CAF50;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.accept-btn:hover {
+    background-color: #45a049;
+}
+
+.decline-btn {
+    background-color: #f44336;
+    color: white;
+    transition: background-color 0.3s ease;
+}
+
+.decline-btn:hover {
+    background-color: #d73833;
+}

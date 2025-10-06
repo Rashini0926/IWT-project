@@ -1,0 +1,90 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color:#c9d6ff;
+    background:linear-gradient(to right,#e2e2e2,#c9d6ff);
+}
+.container {
+    width: 60%;
+    color:black;
+    margin: 50px auto; 
+    padding: 30px;
+    background-color: white; 
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(119, 36, 36, 0.1); 
+}
+h2 {
+    font-size: 1.8em;
+    margin-bottom: 25px;
+    color: #333;
+}
+.form-group {
+    margin-bottom: 20px;
+    text-align: left; 
+}
+.form-group input, 
+.form-group select {
+    width: 100%; 
+    padding: 12px;
+    font-size: 1em;
+    border: 1px solid rgb(73, 73, 75);
+    background-color:ghostwhite;
+    border-radius: 5px;
+    box-sizing: border-box; 
+    margin-top: 5px; 
+}
+.time-group, 
+.counter-group {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.time-group input, 
+.counter-group input {
+    width: 48%; 
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+.payment-method {
+    display: flex;
+    justify-content: flex-start; 
+    gap: 15px; 
+    margin-top: 15px;
+    align-items: center;
+}
+.payment-method label {
+    font-size: 1em;
+    color: #555;
+}
+.more-options {
+    margin-top: 15px;
+}
+.more-options a {
+    color: #007bff;
+    text-decoration: none;
+    font-weight: bold;
+}
+.more-options a:hover {
+    text-decoration: underline;
+}
+.buttons {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 25px;
+}
+.buttons button {
+    width: 48%; 
+    padding: 12px;
+    background-color: aquamarine;
+    color: black;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+.buttons button:hover {
+    background-color: rgb(146, 242, 131);
+}

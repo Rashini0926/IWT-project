@@ -1,0 +1,124 @@
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    background-color:#c9d6ff;
+    background:linear-gradient(to right,#e2e2e2,#c9d6ff);
+}
+
+/* Styling for the container */
+.container {
+    max-width: 600px;
+    margin: 50px auto;
+    padding: 20px;
+    background-color: white;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border-radius: 8px;
+    text-align: center;
+}
+
+/* Heading styling */
+.container h2 {
+    color: #333;
+    margin-bottom: 30px;
+    font-size: 2em;
+}
+
+/* Form container for proper spacing */
+.form-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 20px;
+}
+
+/* Form group styling */
+.form-group {
+    width: 100%;
+}
+
+.form-group label {
+    display: block;
+    font-weight: bold;
+    margin-bottom: 8px;
+    color: #333;
+    text-align: left;
+   
+}
+
+.form-group input {
+    width: 90%;
+    padding: 10px;
+    font-size: 1em;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+    transition: border-color 0.3s ease;
+}
+
+/* Change input border on focus */
+.form-group input:focus {
+    border-color: #007BFF;
+    outline: none;
+}
+
+/* Password group for toggle visibility styling */
+.password-group {
+    position: relative;
+}
+
+.password-group input {
+    padding-right: 10px;
+}
+
+.password-group .toggle-password {
+    position: absolute;
+    right: 10px;
+    top: 50%;
+    transform: translateY(-50%);
+    cursor: pointer;
+}
+
+/* Styling for line breaks */
+.form-group input + br {
+    display: none;
+}
+
+/* Button styles */
+button {
+    background-color: #007BFF;
+    color: white;
+    padding: 10px 20px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    font-size: 1em;
+}
+
+button:hover {
+    background-color: #0056b3;
+}
+
+/* Log out button styling */
+.log-out {
+    margin-top: 20px;
+}
+
+.log-out button {
+    background-color: aquamarine;
+}
+
+.log-out button:hover {
+    background-color: rgb(146, 242, 131);
+}
+
+/* Responsive design for smaller screens */
+@media (max-width: 768px) {
+    .form-container {
+        display: block;
+    }
+
+    .form-group {
+        width: 100%;
+    }
+}

@@ -1,0 +1,54 @@
+
+
+body {
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 0;
+    background-image: url("...img/page2.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+
+}
+
+
+
+main {
+    display: flex;
+    justify-content: space-around;
+    margin: 20px;
+}
+
+.report-form {
+    border: 1px solid #ccc;
+    padding: 20px;
+    margin-top: 20px;
+    width: 140%;
+    border-radius: 8px;
+}
+
+.report-form label {
+    display: block;
+    margin-bottom: 8px;
+}
+
+.report-form input, .report-form select, .report-form textarea {
+    width: 100%;
+    padding: 8px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+.report-form button {
+    padding: 10px 20px;
+    background-color: #333;
+    color: white;
+    border: none;
+    cursor: pointer;
+    border-radius: 4px;
+}
+
+.report-form button:hover {
+    background-color: #555;
+}
+

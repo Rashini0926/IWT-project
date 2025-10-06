@@ -1,0 +1,467 @@
+
+body{
+    background:linear-gradient(to right,#e2e2e2,#c9d6ff);
+    margin: 0;
+    padding: 0;
+}
+/*sign up & login form*/
+.from{
+    justify-content: center;
+    display: flex;
+    width: 400px;
+    margin: auto; 
+    margin-top: 5%; 
+    margin-bottom: 5%;
+    border-radius: 10px;
+    background-color:aliceblue;
+}
+.sign-form{
+    text-align: center;
+    font-family: "poppins",sans-serif;
+    
+}
+.error-msg{
+    color: white;
+    background-color: red;
+    border-radius: 5px;
+}
+.text{
+    padding:5px;
+}
+.field{
+    border-radius: 20px;
+    border: none;
+    outline: none;
+    padding: 0 5px 0 30px;
+    font-size: 15px;
+    height: 50px;
+    width: 90%;
+    background-color: aliceblue(254, 196, 255);
+    transition: .2s ease;
+}
+.field:hover, .field:focus{
+    background-color: rgb(255, 255, 255,0 ,255);
+}
+::-webkit-input-placeholder{
+    color: rgb(107, 109, 111);
+    
+}
+.text i{
+    position: relative;
+    top:-33px;
+    left:-163px;
+}
+.agree{
+    text-align: center;
+    justify-content: space-around;
+    color: rgb(0, 3, 3);
+    font-style: none;
+    padding-left: 10px;
+}
+.agree a{
+    color: rgb(29, 103, 186);
+  
+}
+.register{
+    padding-bottom: 20px;
+}
+.submit{
+    height: 45px;
+    width: 100%;
+    font-weight: 500;
+    font-size: 15px;
+    cursor: pointer;
+    border: none;
+    border-radius: 20px;
+    outline: none;
+    background-color: aquamarine;
+    color: black;
+}
+/*room types*/
+.accommodation{
+    position: relative;
+    margin: -16.5% 10% ;
+    z-index: 2;
+    justify-content: center;
+    text-align: center;
+    border-radius: 10px;
+    background-color:rgba(255, 255, 255, 0.63);
+} 
+.para{
+    color: #000;
+    font-family: Raleway, sans-serif;
+    font-size: 1.125rem;
+    font-weight: 400;
+    letter-spacing: .0625rem;
+    line-height: 2.125rem;
+    margin: 0 5%;
+    padding-bottom: 5px;
+}
+.accommodation h2{
+    color: #000;
+    font-family: gothamboldregular, sans-serif;
+    font-size: 2.125rem;
+    font-weight: bold;
+    padding-top: 10px;
+    margin-bottom: 1.25rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+.accommodation h3{
+    color: #000;
+    font-family: gothamboldregular, sans-serif;
+    font-size: 1.625rem;
+    font-weight: bold;
+    letter-spacing: .3125rem;
+    text-align: center;
+    text-transform: uppercase;
+    
+}
+.type{
+    margin-top: 17%;
+}
+.room{
+    display: flex;
+    justify-content: space-between;
+    background-color: white;
+    border-radius: 5px;
+    padding: 10px 0;
+    margin:0% 10% 0 10%;
+}
+.picture img{
+    width: 500px;
+    height: 300px;
+    padding: 10px ;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.details{
+    width: 80%;
+    padding-left: 20px;
+}
+.details h3{
+    font-size:30px;
+    font-family: gothamboldregular, sans-serif;
+}
+.container li {
+    background-color: #eee;
+    font-size: 18px;
+    color: #555;
+}
+.container-lable{
+    font-size:20px;
+    font-family: gothamboldregular, sans-serif;
+
+}
+.facilities ul li, .features ul li, .guests ul li {
+    display: inline-block;
+    border-right: 2px solid;
+    border-color: #000;
+    padding-right: 10px;
+}
+.facilities ul, .features ul, .guests ul {
+    padding-left: 0;
+}
+.facilities li, .features li, .guests li {
+    background-color:white;
+}
+.price{
+    width: 40%;
+    padding-left: 5%;
+    padding-top: 2%;
+}
+.price p{
+    font-family: Georgia, serif;
+    font-weight: bold;
+}
+.stars{
+    color: yellow;
+    font-size: 20px;
+}
+.view-more{
+    background-color:rgb(32, 14, 231);
+    border: none;
+    border-radius: 5px;
+    box-shadow: 0 4px 8px 0 rgb(32, 14, 231);
+    cursor: pointer;
+    width: 120px;
+    height: 30px;
+    margin-top: 10%;
+    padding-top: 10px;
+}
+.view-more a{
+    
+    padding-left: 25px;
+    color: white;
+    font-family: Raleway, sans-serif;
+    font-size: 15px;
+    text-decoration: none;
+}
+.topic{
+    color: #000;
+    font-family: gothamboldregular, sans-serif;
+    font-size: 1.625rem;
+    font-weight: bold;
+    letter-spacing: .3125rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+.packages{
+    display: flex;
+    justify-content: space-between;
+    border:none;
+    margin: 30px;
+    column-gap: 95px;
+}
+.col h3{
+    font-size:20px;
+    font-family: gothamboldregular, sans-serif;
+    text-transform: uppercase;
+}
+.row-1 img{
+    padding-left: 45px;
+    width: 600px;
+    height: 509px;
+}
+.row-2{
+    padding-left: 10px;
+    text-align: center;
+    letter-spacing: .0625rem;
+    line-height: 2.125rem;
+    font-family: Raleway, sans-serif;
+}
+.btn{
+    text-align: center;
+}
+.btn button{
+    font-family:"gothamboldregular, sans-serif";
+    font-size: 18px;
+    background: black;
+    font-weight: 400;
+    padding: 5px 5px 5px 5px;
+    margin-left: 10px;
+    text-align: center;
+    text-decoration: none;
+    letter-spacing: .0625rem;
+    color:bisque;
+    border: none;
+    border-radius: 5px;
+    cursor:pointer;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transition-duration: 0.3s;
+    transition-property: box-shadow,transform;
+}
+.btn button:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transform: scale(1.1);
+}
+/*rooms details*/
+.view{
+    margin: 0 20% 0 20%;
+    justify-content: center;
+    text-align: center;
+}
+.view h2{
+    color: #000;
+    font-family: gothamboldregular, sans-serif;;
+    font-size:30px;
+    font-weight: bold;
+    text-align: center;
+    text-transform: uppercase;
+}
+.view p{
+    color: #000;
+    font-family: Raleway, sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+    line-height: 2.125rem;
+    margin: 0;
+    text-align: center;
+}
+.view h3{
+    color: #000;
+    font-family: gothamboldregular, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: .125rem;
+    line-height: 1.5rem;
+    text-align: center;
+    text-transform: uppercase;
+}
+.view-details{
+    display: flex;
+    margin: 5% 10% 5% 10%;
+}
+.view-details-more{
+    padding-left: 30px;
+    display: flex;
+    flex-direction: column;
+    row-gap: 1.875rem;
+}
+.view-details-more h4{
+    color: #000;
+    font-family: gothamboldregular, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: .125rem;
+    line-height: 1.5rem;
+    margin-bottom: 1.875rem;
+    text-transform: uppercase;
+}
+.view-details-more p{
+    color: #000;
+    font-family: Raleway, sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: .0625rem;
+    line-height: 2.125rem;
+}
+.view-details-more div{
+   padding-left: 5%;
+   background-color: white;
+}
+/* resevation*/
+.Booking-header{
+    text-align: center;
+    margin: 0 30% 0 30%;
+}
+.reservation{
+    margin:auto;
+    width: 50%;
+    border-radius: 10px;
+    background: transparent;
+    background-color: white;
+    
+}
+.information-flex{
+    display: flex;
+    padding-top: 10px;
+}
+.information-flex1{
+    width: 50%;
+}
+.information-flex1{
+    width: 40%;
+    margin-right: 10%;
+}
+.information{
+    padding: 10px 0px 10px 20px;
+    border-radius: 10px;
+    background-color: transparent;
+    color: #000;
+    font-size: 30px;
+    font-family:sans-serif;
+    font-size: 1.125rem;
+    font-weight: 400;
+}
+.information input{
+    margin: 10px 20px 20px 0px;
+    border: none;
+    border-radius: 5px;
+    width: 105%;
+    height: 30px;
+    border: 1px solid rgb(73, 73, 75);
+    background-color:ghostwhite;
+    padding-left: 15px;
+    padding-right: 10px;
+}
+.confirm-btns{
+    margin: 10px 10px;
+    display: flex;
+    justify-content: space-between;
+}
+.confirm-btns button a{
+    text-decoration: none;
+    text-transform: uppercase;
+    font-family:"gothamboldregular, sans-serif";
+    background-color: #000;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+
+}
+.confirm-btns button{
+    text-transform: uppercase;
+    font-family:"gothamboldregular, sans-serif";
+    background-color: #000;
+    color: white;
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    cursor: pointer;
+    padding: 10px 10px 10px 10px;
+    margin-left: -20px;
+}
+.confirm-btns button:hover{
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    transform: scale(1.1);
+}
+/*update*/
+.Booking-header{
+    font-size: 30px;
+    font-family: Raleway, sans-serif;
+}
+.Booking-header button {
+    background-color: #0015ff;
+    border: none;
+    border-radius: 30px;
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    width: 20%;
+    cursor: pointer;
+    padding: 10px;
+}
+.Booking-header button a{
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+table {
+    width: 90%;
+    border-collapse: collapse;
+    margin: 20px 0px 20px 70px;
+    font-family: Raleway, sans-serif;
+    font-size: 15px;
+    text-align: left;
+}
+table th, table td {
+    padding: 10px 10px;
+    text-align: center;
+    border-bottom: 1px solid black;
+}
+table th {
+    color: white;
+    background-color:#0015ff;
+}
+table tbody tr:nth-child(even) {
+    background-color: #f3f3f3;
+}
+table tbody tr:hover {
+    background-color: #f1f1f1;
+}
+.delete-icon{
+    text-decoration: none;
+    font-size: 15px;
+    color: white;
+    padding: 5px;
+    border-radius: 2px;
+    background-color: red;
+    margin-left: 20px;
+}
+.edit-icon {
+    text-decoration: none;
+    font-size: 15px;
+    color:white;
+    padding: 5px;
+    border-radius: 2px;
+    background-color: rgb(6, 85, 221);
+    margin-left:89.5%;
+
+}
+.edit-icon:hover, .delete-icon:hover {
+    box-shadow: 0 4px 8px 0 rgba(0, 0, 0, 0.2), 0 6px 20px 0 rgba(0, 0, 0, 0.19);
+    cursor: pointer;
+}
+

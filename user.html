@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    
+    <link rel="stylesheet" href="styles\user.css">
+    <title>Crown Inn</title>
+    <link rel="stylesheet" href="styles/styles.css">
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles/headerStyle.css">    
+    <link rel="stylesheet" href="styles/footerStyle.css">   
+
+</head>
+<body>
+    <header class="main-row"></header>
+        <div class="row1">
+            <div class ="row11">
+                <img src="images/logo.jpg"> 
+                <span> CROWN INN HOTEL</span>   
+            </div>
+            <div class="row12">
+                <button class="signup"><a href="signForm.php">Sign Up</a> </button>
+                <button class="login"><a href="login.php">Sign In</a></button>
+                <a href="#"></a><i class='bx bxs-user-circle'></i></a>
+            </div>
+        </div>
+        <div class="row2">
+            <ol>
+                <li><a href="aboutUspage.php">Home</a> </li>
+                <li><a href="RoomDetails.php">Accommodation</a> </li>
+                <li><a href="page1.php">Support</a> </li>
+                <li><a href="weddinghall.php">Wedding</a> </li>
+                <li><a href="reviws.php">Reviews</a> </li>
+                <li><a href="termsCondition.php">Terms & Condition</a> </li>
+                
+                <div class="row21">
+                    <input type ="search" class="search" placeholder="search more....">
+                </div>
+                <i class='bx bx-search'></i>
+            </ol>
+        </div>    
+    </header>
+
+<div class="container">
+    <h2>WELCOME!</h2>
+
+    <form action="" method="post">
+        <div class="form-container">
+
+            <div class="form-group">
+                <label for="first-name">First Name</label>
+                <input type="text" id="first-name" placeholder="First Name"><br></br>
+            </div>
+
+            <div class="form-group">
+                <label for="last-name">Last Name</label>
+                <input type="text" id="last-name" placeholder="Last Name"><br></br>
+            </div>
+
+            <div class="form-group">
+                <label for="username">User Name</label>
+                <input type="text" id="username" placeholder="User Name"><br></br>
+            </div>
+
+            <div class="form-group">
+                <label for="email">Email Address</label>
+                <input type="email" id="email" placeholder="Email Address"><br></br>
+            </div>
+
+            <div class="form-group">
+                <label for="contact">Contact Number</label>
+                <input type="tel" id="contact" placeholder="Contact Number"><br></br>
+            </div>
+
+            <div class="form-group password-group">
+                <label for="old-password">Old Password</label>
+                <input type="password" id="old-password" placeholder="Old Password"><br></br>
+                <span class="toggle-password" onclick="togglePasswordVisibility('old-password')"></span>
+            </div>
+
+            <div class="form-group password-group">
+                <label for="new-password">New Password</label>
+                <input type="password" id="new-password" placeholder="New Password"><br></br>
+                <span class="toggle-password" onclick="togglePasswordVisibility('new-password')"></span>
+            </div>
+        </div>
+
+        <div class="log-out">
+            <span>Need to Log Out?</span>
+            <button type="button">Log out</button>
+        </div>
+    </form>
+</div>
+<footer class="footer">
+    <div class="row3">
+       <div class="logo-section">
+           <a href="#"><img src="images/logo.jpg"class="logo"></a>
+           <h3>CROWN INN HOTEL</h3>
+           <p>The Crown Inn</p>
+           <p>48,Galle road,</p>
+           <p>Colombo 01,Sri Lanka</p>
+       </div>
+       <div class="list-section">
+           <ul>
+               <li><a href="aboutUspage.php">Home</a></li>
+               <li><a href="RoomDetails.php">Accommodation</a></li>
+               <li><a href="page1.php">Support</a></li>
+               <li><a href="weddinghall.php">Wedding</a></li>
+               <li><a href="reviws.php">Reviews</a> </li>
+           </ul>
+       </div>
+       <div class="list-section">
+           <ul>
+               <li><a href="single.php">Single Rooom</a></li>
+               <li><a href="deluxe.php">Deluxe Room</a></li>
+               <li><a href="family.php">Family Room</a></li>
+               <li><a href="termsCondition.php">Terms & Conditions</a></li>
+           </ul>
+       </div>
+       <div class="contact-section">
+           <h3>Contact us</h3>
+           <p><span>&#9742;</span>011-2407043</p>
+           <p><span>&#9993;</span>CrownInn@gmail.com</p>
+       </div>
+       <div class="rating-section">
+           <h3>Rating</h3>
+           <div class="stars">
+               <span>&#9733;</span> <!-- Filled star -->
+               <span>&#9733;</span> 
+               <span>&#9733;</span>
+               <span>&#9734;</span><!-- Empty stars -->
+               <span>&#9734;</span>
+           </div>
+           <h3>Follow us</h3>
+           <div class="social-media-section">
+               <a href="https:/www.facebook.com"><i class="fab fa-facebook"></i></a>
+               <a href="https:/www.instagram.com"><i class="fab fa-instagram"></i></a>
+               <a href="https:/www.twitter.com"><i class="fab fa-twitter"></i></a>
+               <a href="https:/www.youtube.com"><i class="fab fa-youtube"></i></a>
+               <a href="https:/www.linkedin.com"><i class="fab fa-linkedin-in"></i></a>
+           </div>
+       </div>
+    </div>
+    <div class="row4">
+       <p>Copyright @2024 The Crown Inn Hotel All rigth reserved</p>
+    </div>
+   </footer>
+
+<script src="js/user.js"></script>
+
+</body>
+</html>
